@@ -1,7 +1,6 @@
 ---
 name: JAD ALOUTA
 neptun: PEJE99
-id: "[project ID to be added from the course brief]"
 ---
 # SmartCoach AI: An Explainable Football Decision Support System for La Liga
 
