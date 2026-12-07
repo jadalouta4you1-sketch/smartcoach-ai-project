@@ -1,7 +1,6 @@
 ---
 name: JAD ALOUTA
 neptun: PEJE99
-id: "[project ID to be added]"
 github: "[repository URL to be added]"
 github_project: "[GitHub Projects board URL to be added]"
 ---
