@@ -8,7 +8,6 @@ project_outline: "[[00-project/01-project-outline]]"
 Author: JAD ALOUTA  
 Neptun: PEJE99  
 Supervisor: Ahmad Abdalla Mhd Mouayad  
-Project ID: [to be added]
 
 ---
 
